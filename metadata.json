@@ -1,0 +1,5 @@
+{
+  "name": "NQ Quant Backtester",
+  "description": "Interactive market probability analyzer for Nasdaq-100 intraday setups, featuring algorithmic scenario mapping and AI-driven market psychological analysis.",
+  "requestFramePermissions": []
+}
